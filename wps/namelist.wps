@@ -1,0 +1,36 @@
+&share
+ wrf_core = 'ARW',
+ max_dom = 3,
+ nocolons = .true.,
+ start_date = '2025-11-07_06:00:00', '2025-11-07_06:00:00', '2025-11-07_06:00:00',
+ end_date   = '2025-11-08_06:00:00', '2025-11-08_06:00:00', '2025-11-08_06:00:00',
+ interval_seconds = 10800,
+/
+
+&geogrid
+ parent_id = 1, 1, 2,
+ parent_grid_ratio = 1, 3, 3,
+ i_parent_start = 1, 16, 24,
+ j_parent_start = 1, 16, 24,
+ e_we = 58, 79, 97,
+ e_sn = 58, 79, 97,
+ geog_data_res = 'default', 'default', 'default',
+ dx = 18000,
+ dy = 18000,
+ map_proj = 'lambert',
+ ref_lat = -25.491,
+ ref_lon = -52.526,
+ truelat1 = -25.491,
+ truelat2 = -25.491,
+ stand_lon = -52.526,
+ geog_data_path = '/home/jovyan/privado/gis4wrf/datasets/geog/',
+/
+
+&ungrib
+ out_format = 'WPS',
+ prefix = 'ERA5',
+/
+
+&metgrid
+ fg_name = 'ERA5',
+/
