@@ -1,0 +1,8 @@
+variavel,nome,max_g_kg,altura_km,temperatura_C,pressao_hPa,limiar_g_kg,j,i
+QCLOUD,Nuvem (QCLOUD),4.052,4.89,2.2,559.5,0.1,67,37
+QRAIN,Chuva (QRAIN),6.651,4.23,6.4,608.4,0.5,82,49
+QICE,Gelo (QICE),2.573,10.99,-34.4,248.4,0.05,64,26
+QSNOW,Neve (QSNOW),2.719,13.22,-58.9,174.9,0.1,84,35
+QGRAUP,Graupel (QGRAUP),9.105,10.38,-31.3,270.2,0.5,55,53
+QHAIL,Granizo (QHAIL),8.067,5.53,-2.5,515.7,0.1,85,61
+SLW,Água super-resfriada (SLW),6.338,5.48,-1.2,520.4,0.2,66,34
