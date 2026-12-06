@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parte 1: Sondagens & Emanuel (1994) — Rio Bonito do Iguaçu – PR (07/11/2025)</title>
+<style>
+:root { --bg:#0b132b; --card:#131e3a; --border:#2e4066; --txt:#f8fafc; --muted:#94a3b8; --cyan:#38bdf8; --amber:#fbbf24; --rose:#f87171; --emerald:#34d399; }
+* { box-sizing:border-box; }
+body { margin:0; font:16px/1.6 system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--txt); padding:24px; }
+main { max-width:1180px; margin:0 auto; display:grid; gap:22px; }
+.hero, section { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:22px 26px; }
+h1 { margin:0 0 8px; font-size:27px; }
+h2 { margin:0 0 14px; font-size:20px; color:var(--cyan); border-bottom:1px solid var(--border); padding-bottom:6px; }
+h3 { margin:14px 0 8px; font-size:16px; color:var(--amber); }
+.badge { display:inline-block; background:#1e293b; border:1px solid var(--amber); color:var(--amber); padding:3px 10px; border-radius:999px; font-size:13px; font-weight:700; margin-bottom:10px; }
+.kpis { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin-top:14px; }
+.kpi { background:#0f172a; border:1px solid var(--border); border-radius:8px; padding:12px 14px; }
+.kpi b { display:block; font-size:21px; color:var(--cyan); }
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(360px,1fr)); gap:16px; }
+.grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:14px; }
+figure { margin:0; background:#0f172a; border:1px solid var(--border); border-radius:8px; padding:10px; }
+figure img { width:100%; border-radius:6px; display:block; background:#fff; }
+figcaption { margin-top:6px; font-size:13.5px; color:var(--muted); }
+table { width:100%; border-collapse:collapse; background:#0f172a; border-radius:8px; overflow:hidden; margin-top:8px; }
+th, td { border:1px solid var(--border); padding:8px 10px; font-size:14px; }
+th { background:#1e293b; color:var(--cyan); text-align:left; }
+a { color:var(--cyan); text-decoration:none; font-weight:600; }
+a:hover { text-decoration:underline; }
+.links { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+.links a { background:#0f172a; border:1px solid var(--border); padding:8px 13px; border-radius:8px; font-size:14px; }
+.links a.destaque { border-color:var(--cyan); background:#0c223f; }
+code { background:#0f172a; padding:2px 5px; border-radius:4px; color:var(--amber); font-size:13.5px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <span class="badge">UFSC • FSC7116 Meteorologia de Mesoescala • Parte 1 (Radiossondagens & Kerry Emanuel, 1994)</span>
+    <h1>Diagnóstico Termodinâmico e Cinemático — Rio Bonito do Iguaçu – PR (07/11/2025)</h1>
+    <p>Análise completa de três radiossondagens reais da estação <b>Foz do Iguaçu — Cataratas (SBFI) (WMO 83827)</b> (<code>-25,51°, -54,58°</code>, elevação <code>180 m</code>), processadas via <code>MetPy</code>, índices oficiais da Universidade de Wyoming e algoritmo <code>wyoming.f / wyoming.py</code> de Kerry Emanuel (1994).</p>
+    <div class="kpis">
+      <div class="kpi"><span>Estável (06/11/2025 12Z)</span><b>MUCAPE 0,0 J/kg</b><small>PW = 18,3 mm • K = 3,5 °C</small></div>
+      <div class="kpi"><span>Neutra / Evento (07/11 12Z)</span><b>SRH -574,8 m²/s²</b><small>JBN 41–48 kt • Shear 30,8 m/s • PW 46,5 mm</small></div>
+      <div class="kpi"><span>Instável (05/11/2025 00Z)</span><b>MUCAPE 3299,2 J/kg</b><small>MUCIN = -106,7 J/kg • PW = 42,5 mm</small></div>
+      <div class="kpi"><span>Emanuel 1994 (05/11 00Z)</span><b>1889,4 / 3048,3 J/kg</b><small>Reversível / Pseudoadiabático (−38,0%)</small></div>
+    </div>
+    <div class="links">
+      <a class="destaque" href="index.html">← Página Principal (Parte 1 + WRF)</a>
+      <a class="destaque" href="apresentacao_parte1.html">Apresentação Web Parte 1 (10 Slides)</a>
+      <a href="apresentacao/apresentacao_meso_riobonito_07nov2025.pdf">Defesa Oral 20 min (PDF)</a>
+      <a href="apresentacao/apresentacao_meso_riobonito_07nov2025.pptx">Defesa Oral 20 min (.pptx)</a>
+      <a href="apresentacao/apresentacao_parte1_lab_riobonito_07nov2025.pdf">Apresentação 1: Laboratório (PDF)</a>
+      <a href="apresentacao/apresentacao_parte1_lab_riobonito_07nov2025.pptx">Apresentação 1: Laboratório (.pptx)</a>
+      <a href="Seminario_plot_sounding_riobonito_07nov2025.ipynb">Notebook Jupyter/Colab (.ipynb)</a>
+      <a href="metpack/metricas_notebook.json">metricas_notebook.json</a>
+      <a href="README.md">README do Projeto</a>
+    </div>
+  </div>
+
+  <section>
+    <h2>1. As Três Sondagens Reais e Controle de Qualidade (QC)</h2>
+    <table>
+      <thead><tr><th>Parâmetro Auditado</th><th>1. Estável (06/11/2025 12Z)</th><th>2. Neutra (07/11/2025 12Z)</th><th>3. Instável (05/11/2025 00Z)</th><th>Sensibilidade (sem 983–958 hPa)</th></tr></thead>
+      <tbody>
+        <tr><td><b>Pressão Superficial</b></td><td>988,0 hPa</td><td>979,0 hPa</td><td>983,0 hPa</td><td>925,0 hPa</td></tr>
+        <tr><td><b>Água Precipitável (PW)</b></td><td>18,3 mm</td><td>46,5 mm</td><td><b>42,5 mm</b></td><td>34,3 mm</td></tr>
+        <tr><td><b>SBCAPE / SBCIN</b></td><td>0,0 / 0,0 J/kg</td><td>-67,1 / -190,9 J/kg</td><td>3299,2 / -106,7 J/kg</td><td>1497,0 / -16,7 J/kg</td></tr>
+        <tr><td><b>MUCAPE / MUCIN</b></td><td>0,0 / 0,0 J/kg</td><td>341,1 / -15,0 J/kg</td><td><b>3299,2 / -106,7 J/kg</b></td><td>1694,1 / -3,9 J/kg</td></tr>
+        <tr><td><b>Emanuel CAPE Máx (Rev / Pseudo)</b></td><td>2,8 / 2,8 J/kg</td><td>-0,0 / 0,0 J/kg</td><td><b>1889,4 / 3048,3 J/kg</b></td><td>—</td></tr>
+        <tr><td><b>K-Index / Total Totals / Showalter</b></td><td>3,5 °C / 22,6 °C / 13,1 K</td><td>37,8 °C / 41,6 °C / 1,3 K</td><td><b>42,2 °C / 50,3 °C / -3,5 K</b></td><td>42,2 °C / 50,3 °C / -3,5 K</td></tr>
+        <tr><td><b>Bulk Shear 0–6 km</b></td><td>19,8 m/s (38,5 kt)</td><td>30,8 m/s (59,8 kt)</td><td><b>24,5 m/s (47,7 kt)</b></td><td>19,3 m/s</td></tr>
+        <tr><td><b>SRH 0–3 km (Bunkers LM — HS)</b></td><td>46,4 m²/s²</td><td>-574,8 m²/s²</td><td><b>-65,8 m²/s²</b></td><td>-64,9 m²/s²</td></tr>
+      </tbody>
+    </table>
+    <h3>Verificação de Camadas de Gradiente Intenso (QC — 05/11/2025 00Z)</h3>
+    <table>
+      <thead><tr><th>Camada</th><th>Δz</th><th>ΔT</th><th>Γ (K/km)</th><th>Δθe</th><th>Classificação QC</th></tr></thead>
+      <tbody><tr><td>200.0 → 199.0 hPa</td><td>32 m</td><td>-0.4 °C</td><td>12.50 K/km</td><td>-0.1 K</td><td>Superadiabática</td></tr><tr><td>59.0 → 55.0 hPa</td><td>429 m</td><td>+3.7 °C</td><td>-8.62 K/km</td><td>+17.9 K</td><td>Salto de θe</td></tr><tr><td>54.0 → 51.0 hPa</td><td>349 m</td><td>+3.1 °C</td><td>-8.88 K/km</td><td>+15.2 K</td><td>Salto de θe</td></tr><tr><td>39.0 → 35.0 hPa</td><td>670 m</td><td>+0.4 °C</td><td>-0.60 K/km</td><td>+17.8 K</td><td>Salto de θe</td></tr><tr><td>34.0 → 32.0 hPa</td><td>381 m</td><td>+2.4 °C</td><td>-6.30 K/km</td><td>+16.3 K</td><td>Salto de θe</td></tr><tr><td>28.0 → 25.0 hPa</td><td>724 m</td><td>+1.5 °C</td><td>-2.07 K/km</td><td>+24.5 K</td><td>Salto de θe</td></tr></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>2. Diagramas Termodinâmicos Skew-T / Log-P</h2>
+    <figure style="margin-bottom:14px;">
+      <img src="metpack/fig_3_soundings_complete_analysis.png" alt="Tríplice Skew-T">
+      <figcaption>Comparação lado a lado dos três regimes atmosféricos em Foz do Iguaçu — Cataratas (SBFI) (83827).</figcaption>
+    </figure>
+    <div class="grid3">
+      <figure><img src="metpack/fig_sounding_1_estavel.png" alt="Estável"><figcaption>1. Estável (06/11/2025 12Z)</figcaption></figure>
+      <figure><img src="metpack/fig_sounding_2_neutra.png" alt="Neutra"><figcaption>2. Neutra (07/11/2025 12Z)</figcaption></figure>
+      <figure><img src="metpack/fig_sounding_3_instavel.png" alt="Instável"><figcaption>3. Instável (05/11/2025 00Z)</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>3. Matrizes 2D de Convecção de Kerry Emanuel (1994)</h2>
+    <figure>
+      <img src="metpack/fig_3_soundings_emanuel_matrices.png" alt="Matrizes 2D de Emanuel">
+      <figcaption>Anomalia de temperatura de densidade <code>ΔTρ</code> (modo reversível com retenção de condensado) vs temperatura virtual <code>ΔTv</code> (modo pseudoadiabático) sem o piso artificial de −4 K, com isolinha de 0 K destacada.</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>4. Perfis Verticais até 200 hPa (θ, θe, θes, N², S e r)</h2>
+    <div class="grid2">
+      <figure><img src="metpack/fig_perfis_theta_triplice.png" alt="Perfis Theta"><figcaption>Perfis de θ, θe e θes até 200 hPa nos três regimes.</figcaption></figure>
+      <figure><img src="metpack/fig_3_soundings_profiles_comparison.png" alt="Comparação Perfis"><figcaption>Comparação vertical de θe, N², S e r até 200 hPa.</figcaption></figure>
+    </div>
+    <figure style="margin-top:14px;">
+      <img src="metpack/fig_cap2_profiles.png" alt="Cap 2 Profiles">
+      <figcaption>Diagnóstico detalhado do Capítulo 2 de Emanuel (1994) para o caso instável (05/11/2025 00Z).</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>5. Cinemática no Hemisfério Sul (Hodógrafo & Bunkers LM) e Conferência de Índices</h2>
+    <div class="grid2">
+      <figure>
+        <img src="metpack/fig_kinematics_hodograph.png" alt="Hodógrafo HS">
+        <figcaption>Hodógrafos no HS comparando 05/11/2025 00Z (vento fraco em 925 hPa: <code>7,0 kt / 3,6 m/s</code>, <code>SRH 0–3 km LM = -65,8 m²/s²</code>) e 07/11/2025 12Z (dia do tornado: JBN de <code>41,0 kt</code> em 925 hPa / <code>48,0 kt</code> em 905 hPa, forte giro anti-horário no HS e <code>SRH 0–3 km LM = -574,8 m²/s²</code>).</figcaption>
+      </figure>
+      <div>
+        <h3>Conferência Oficial Wyoming vs. MetPy (05/11/2025 00Z)</h3>
+        <table>
+          <thead><tr><th>Índice</th><th>Wyoming</th><th>MetPy</th><th>Δ</th></tr></thead>
+          <tbody><tr><td><b>PW (Água Precipitável)</b></td><td>42,5</td><td>42,5</td><td>0,00</td></tr><tr><td><b>MUCAPE (Most Unstable CAPE)</b></td><td>1819,7</td><td>3299,2</td><td>1479,50</td></tr><tr><td><b>MUCIN (Most Unstable CIN)</b></td><td>-46,5</td><td>-106,7</td><td>-60,20</td></tr><tr><td><b>SBCAPE (Surface-Based CAPE)</b></td><td>n/d</td><td>3299,2</td><td>n/d</td></tr><tr><td><b>SBCIN (Surface-Based CIN)</b></td><td>n/d</td><td>-106,7</td><td>n/d</td></tr><tr><td><b>LCL Pressão (LCLP)</b></td><td>820,0</td><td>931,3</td><td>111,30</td></tr><tr><td><b>K-Index (KINX)</b></td><td>42,2</td><td>42,2</td><td>0,00</td></tr><tr><td><b>Total Totals (TOTL)</b></td><td>50,3</td><td>50,3</td><td>0,00</td></tr><tr><td><b>Showalter Index (SHOW)</b></td><td>-3,4</td><td>-3,5</td><td>-0,10</td></tr><tr><td><b>SWEAT Index (SWET)</b></td><td>243,2</td><td>243,2</td><td>0,00</td></tr><tr><td><b>Lifted Index (LIFT/LFVT)</b></td><td>-4,6</td><td>-6,3</td><td>-1,70</td></tr><tr><td><b>DCAPE (Downdraft CAPE)</b></td><td>1455,5</td><td>1457,3</td><td>1,80</td></tr></tbody>
+        </table>
+        <h3>Comparação dos 3 Métodos de DCAPE</h3>
+        <table>
+          <thead><tr><th>Sondagem</th><th>Wyoming</th><th>MetPy</th><th>Emanuel (Máx)</th></tr></thead>
+          <tbody>
+            <tr><td>06/11/2025 12Z</td><td>1199,0 J/kg</td><td>1200,8 J/kg</td><td>278,6 J/kg</td></tr>
+            <tr><td>07/11/2025 12Z</td><td>695,8 J/kg</td><td>699,2 J/kg</td><td>124,2 J/kg</td></tr>
+            <tr><td><b>05/11/2025 00Z</b></td><td><b>1455,5 J/kg</b></td><td><b>1457,3 J/kg</b></td><td><b>198,9 J/kg</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+</main>
+</body>
+</html>

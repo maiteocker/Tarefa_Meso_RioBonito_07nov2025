@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parte 1: Sondagens &amp; Emanuel (1994) — Rio Bonito do Iguaçu – PR (07/11/2025)</title>
+<style>
+:root { --bg:#0b132b; --card:#131e3a; --border:#2e4066; --txt:#f8fafc; --muted:#94a3b8; --cyan:#38bdf8; --amber:#fbbf24; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--txt); font:17px/1.5 system-ui,sans-serif; }
+.barra { position:sticky; top:0; display:flex; align-items:center; gap:10px; padding:10px 18px; background:var(--card); border-bottom:1px solid var(--border); flex-wrap:wrap; }
+.barra .titulo { font-weight:700; margin-right:auto; color:var(--cyan); }
+.barra button, .barra a { font:inherit; font-size:14px; color:var(--txt); background:#1e293b; border:1px solid var(--border); border-radius:6px; padding:5px 11px; cursor:pointer; text-decoration:none; }
+main { max-width:1240px; margin:16px auto; padding:0 16px; }
+.slide { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:22px 26px; min-height:78vh; display:flex; flex-direction:column; gap:14px; }
+.slide[hidden] { display:none; }
+header { display:flex; justify-content:space-between; border-bottom:2px solid var(--cyan); padding-bottom:10px; }
+.num { margin:0; color:var(--amber); font-weight:700; font-size:14px; }
+h2 { margin:2px 0 0; font-size:26px; }
+.tempo { color:var(--amber); font-weight:700; }
+.duas { display:grid; grid-template-columns:1fr 1.15fr; gap:20px; align-items:center; }
+figure { margin:0; background:#0f172a; border:1px solid var(--border); border-radius:8px; padding:10px; }
+figure img { width:100%; border-radius:6px; display:block; background:#fff; }
+figcaption { font-size:13.5px; color:var(--muted); margin-top:6px; }
+code { background:#0f172a; padding:2px 5px; border-radius:4px; color:var(--amber); }
+a { color:var(--cyan); }
+@media (max-width:900px) { .duas { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<nav class="barra">
+  <span class="titulo">FSC7116 — Parte 1: Sondagens &amp; Emanuel (1994) — SBFI (83827)</span>
+  <button id="ant">◀ Anterior</button>
+  <span id="ind">1 / 10</span>
+  <button id="prox">Próximo ▶</button>
+  <a href="index_parte1.html">Diagnóstico Completo</a>
+  <a href="apresentacao/apresentacao_meso_riobonito_07nov2025.pdf">Defesa Oral (PDF)</a>
+  <a href="apresentacao_parte2.html">Parte 2 (WRF)</a>
+  <a href="index.html">Página Principal</a>
+</nav>
+<main>
+  <section class="slide" id="s1"><header><div><p class="num">Slide 1/10</p><h2>1/10 — Diagnóstico Termodinâmico e Matrizes de Emanuel (1994)</h2></div><p class="tempo">00–01:30 min</p></header><div class="duas"><div><ul><li><b>Estação WMO 83827:</b> Foz do Iguaçu — Cataratas (SBFI), <code>-25,51°, -54,58°</code>, elevação <code>180 m</code>.</li><li><b>Três regimes reais:</b> Estável (<code>06/11 12Z</code>), Neutro/Evento (<code>07/11 12Z</code>) e Instável (<code>05/11 00Z</code>).</li><li><b>Síntese:</b> <code>MUCAPE = 3299,2 J/kg</code> (05/11); <code>PW = 46,5 mm</code>, <code>Shear 0–6 km = 30,8 m/s</code> e <code>SRH 0–3 km LM = -574,8 m²/s²</code> (07/11 12Z).</li></ul></div><figure><img src="figuras/dominios.png" alt="Domínios e Rio Bonito do Iguaçu"><figcaption>Localização regional de Rio Bonito do Iguaçu – PR (domínios WRF 18/6/2 km).</figcaption></figure></div></section>
+  <section class="slide" hidden id="s2"><header><div><p class="num">Slide 2/10</p><h2>2/10 — Forçamento Sinótico e Suporte de Mesoescala</h2></div><p class="tempo">01:30–03:30 min</p></header><div class="duas"><div><ul><li><b>05/11 00Z (Instável):</b> vento fraco em 925 hPa (<code>7,0 kt / 3,6 m/s</code> de 240°), <code>PW = 42,5 mm</code>, <code>SRH 0–3 km LM = -65,8 m²/s²</code>.</li><li><b>07/11 12Z (Dia do Tornado):</b> JBN intenso em 925 hPa (<code>41,0 kt / 21,1 m/s</code> de 10°; <code>48,0 kt</code> em 905 hPa), <code>PW = 46,5 mm</code>, <code>SRH 0–3 km LM = -574,8 m²/s²</code>.</li><li><b>Acoplamento WRF:</b> ERA5 a cada 3 h (38 níveis metgrid), domínios 18/6/2 km com 45 níveis até 50 hPa.</li></ul></div><figure><img src="figuras/dominios.png" alt="Contexto regional"><figcaption>Domínios WRF centrados em Rio Bonito do Iguaçu – PR.</figcaption></figure></div></section>
+  <section class="slide" hidden id="s3"><header><div><p class="num">Slide 3/10</p><h2>3/10 — Tríplice Skew-T / Log-P: Estável vs. Neutra vs. Instável</h2></div><p class="tempo">03:30–05:30 min</p></header><div class="duas"><div><ul><li><b>Estável (06/11 12Z):</b> <code>MUCAPE = 0,0 J/kg</code>, <code>PW = 18,3 mm</code>, <code>K = 3,5 °C</code>, <code>Showalter = 13,1 K</code>.</li><li><b>Neutra (07/11 12Z):</b> <code>MUCAPE = 341,1 J/kg</code>, <code>MUCIN = -15,0 J/kg</code>, <code>PW = 46,5 mm</code>, <code>K = 37,8 °C</code>.</li><li><b>Instável (05/11 00Z):</b> <code>MUCAPE = 3299,2 J/kg</code>, <code>MUCIN = -106,7 J/kg</code>, <code>PW = 42,5 mm</code>, <code>K = 42,2 °C</code>.</li></ul></div><figure><img src="metpack/fig_3_soundings_complete_analysis.png" alt="Tríplice Skew-T"><figcaption>Comparação dos três perfis em SBFI (83827).</figcaption></figure></div></section>
+  <section class="slide" hidden id="s4"><header><div><p class="num">Slide 4/10</p><h2>4/10 — Balanço Energético e Teste de Sensibilidade (05/11 00Z)</h2></div><p class="tempo">05:30–07:30 min</p></header><div class="duas"><div><ul><li><b>Sondagem oficial:</b> <code>MUCAPE = 3299,2 J/kg</code> (Wyoming: <code>1819,7 J/kg</code>), <code>MLCAPE = 1674,2 J/kg</code>, <code>LCL = 931 hPa</code>, <code>LFC = 827 hPa</code>, <code>EL = 168 hPa</code>.</li><li><b>Sensibilidade (sem 983–958 hPa):</b> <code>MUCAPE</code> cai para <code>1694,1 J/kg</code> e <code>PW</code> para <code>34,3 mm</code>.</li><li><b>Controle de Qualidade (QC):</b> 6 camadas auditadas (1 superadiabática em <code>200→199 hPa</code> e 5 saltos estratosféricos de <code>θe</code>).</li></ul></div><figure><img src="metpack/fig_sounding_3_instavel.png" alt="Sondagem instável"><figcaption>Skew-T, hodógrafo e tabela auditada de 05/11/2025 00Z.</figcaption></figure></div></section>
+  <section class="slide" hidden id="s5"><header><div><p class="num">Slide 5/10</p><h2>5/10 — Matrizes 2D de Kerry Emanuel (1994)</h2></div><p class="tempo">07:30–10:00 min</p></header><div class="duas"><div><ul><li><b>Formulação:</b> <code>Tρ ≈ Tv(1 − rl)</code> no modo reversível vs. <code>Tv</code> no pseudoadiabático (sem corte de −4 K).</li><li><b>CAPE Máx (05/11 00Z):</b> Reversível <code>1889,4 J/kg</code> vs. Pseudoadiabático <code>3048,3 J/kg</code> — redução de <b>38,0%</b> por <i>water loading</i>.</li><li><b>Conexão Parte 2:</b> no WRF, <code>QRAIN</code>, <code>QGRAUP</code>, <code>QHAIL</code> e <code>SLW</code> exercem esse freio hidrostático.</li></ul></div><figure><img src="metpack/fig_3_soundings_emanuel_matrices.png" alt="Matrizes de Emanuel"><figcaption>Anomalias ΔTρ (reversível) e ΔTv (pseudoadiabática).</figcaption></figure></div></section>
+  <section class="slide" hidden id="s6"><header><div><p class="num">Slide 6/10</p><h2>6/10 — Perfis Verticais de Estabilidade até 200 hPa</h2></div><p class="tempo">10:00–12:30 min</p></header><div class="duas"><div><ul><li><b>Instabilidade convectiva:</b> em 05/11 00Z, <code>θe</code> cai de <code>355,0 K</code> (983 hPa) até <code>320,7 K</code> (595 hPa).</li><li><b>Estabilidade estática:</b> picos de <code>N²</code> marcam inversões no regime estável; média troposfera quase neutra no instável.</li><li><b>Umidade:</b> razão de mistura superficial de <code>18,18 g/kg</code> em 05/11 00Z.</li></ul></div><figure><img src="metpack/fig_3_soundings_profiles_comparison.png" alt="Perfis comparados"><figcaption>θe, N², S e r(p) até 200 hPa nos três regimes.</figcaption></figure></div></section>
+  <section class="slide" hidden id="s7"><header><div><p class="num">Slide 7/10</p><h2>7/10 — Umidade, Água Precipitável e 3 Métodos de DCAPE</h2></div><p class="tempo">12:30–14:30 min</p></header><div class="duas"><div><ul><li><b>PW integrada:</b> Estável <code>18,3 mm</code> | Neutra <code>46,5 mm</code> | Instável <code>42,5 mm</code>.</li><li><b>DCAPE (05/11 00Z):</b> Wyoming <code>1455,5 J/kg</code>, MetPy <code>1457,3 J/kg</code>, Emanuel (20 níveis baixos) <code>198,9 J/kg</code>.</li><li><b>Motivo físico:</b> MetPy/Wyoming integram desde o mínimo de <code>θe</code> na média troposfera; Emanuel avalia apenas os primeiros 100 hPa.</li></ul></div><figure><img src="metpack/fig_cap2_profiles.png" alt="Perfis Cap 2"><figcaption>Diagnóstico do Cap. 2 de Emanuel (1994) em 05/11/2025 00Z.</figcaption></figure></div></section>
+  <section class="slide" hidden id="s8"><header><div><p class="num">Slide 8/10</p><h2>8/10 — Cinemática no Hemisfério Sul: Hodógrafo &amp; Bunkers LM</h2></div><p class="tempo">14:30–17:00 min</p></header><div class="duas"><div><ul><li><b>05/11 00Z (Instável):</b> vento fraco em 925 hPa (<code>7,0 kt / 3,6 m/s</code> de 240°), shear 0–1 km = <code>3,0 m/s</code>, 0–6 km = <code>24,5 m/s</code>, <code>SRH 0–3 km LM = -65,8 m²/s²</code>.</li><li><b>07/11 12Z (Dia do Tornado):</b> JBN de <code>41,0 kt</code> em 925 hPa (<code>48,0 kt</code> em 905 hPa), forte giro anti-horário no HS (advecção quente), shear 0–1 / 0–6 km = <code>26,2 / 30,8 m/s</code> e <b>SRH 0–1 / 0–3 km LM = -487,2 / -574,8 m²/s²</b>.</li></ul></div><figure><img src="metpack/fig_kinematics_hodograph.png" alt="Hodógrafos HS"><figcaption>Comparação cinemática no HS: 05/11 00Z vs. 07/11 12Z.</figcaption></figure></div></section>
+  <section class="slide" hidden id="s9"><header><div><p class="num">Slide 9/10</p><h2>9/10 — Resolução Espacial: Grades de 1° vs. GOES &amp; WRF 2 km</h2></div><p class="tempo">17:00–19:00 min</p></header><div class="duas"><div><ul><li><b>Diluição em 1° (~110 km):</b> média espacial mascara topos frios (&lt; −60 °C) de núcleos meso-γ (5–20 km).</li><li><b>Operação Defesa Civil:</b> exige GOES-16/19 Canal 13 (2 km, 10 min) + GLM + radar Doppler + WRF explícito ≤ 2 km.</li></ul></div><figure><img src="metpack/fig_perfis_theta_triplice.png" alt="Perfis theta"><figcaption>Perfis verticais de θ, θe e θes até 200 hPa.</figcaption></figure></div></section>
+  <section class="slide" hidden id="s10"><header><div><p class="num">Slide 10/10</p><h2>10/10 — Conclusões da Parte 1 &amp; Transição para o WRF</h2></div><p class="tempo">19:00–20:00 min</p></header><div class="duas"><div><ul><li><b>Síntese:</b> instabilidade extrema em 05/11 (<code>MUCAPE = 3299,2 J/kg</code>; Emanuel Rev <code>1889,4 J/kg</code>) somada a JBN (<code>41–48 kt</code>), <code>PW = 46,5 mm</code> e <code>SRH = -574,8 m²/s²</code> em 07/11 12Z.</li><li><b>Próxima etapa:</b> <a href="apresentacao_parte2.html">Parte 2 (WRF 3D)</a> e <a href="index.html">Página Principal</a>.</li></ul></div><figure><img src="metpack/fig_sounding_2_neutra.png" alt="Sondagem do dia do evento"><figcaption>Sondagem de 07/11/2025 12Z (dia do evento) em SBFI (83827).</figcaption></figure></div></section>
+</main>
+<script>
+const slides = [...document.querySelectorAll('.slide')];
+let i = 0;
+function go(n) {
+  slides[i].hidden = true;
+  i = (n + slides.length) % slides.length;
+  slides[i].hidden = false;
+  document.getElementById('ind').textContent = (i + 1) + ' / ' + slides.length;
+}
+document.getElementById('ant').onclick = () => go(i - 1);
+document.getElementById('prox').onclick = () => go(i + 1);
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') go(i + 1);
+  if (e.key === 'ArrowLeft') go(i - 1);
+});
+</script>
+</body>
+</html>

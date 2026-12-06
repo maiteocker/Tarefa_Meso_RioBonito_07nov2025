@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Parte 2: WRF Rio Bonito do Iguaçu – PR (07/11/2025)</title>
+<style>
+:root { --bg:#0b132b; --card:#131e3a; --border:#2e4066; --txt:#f8fafc; --muted:#94a3b8; --cyan:#38bdf8; --amber:#fbbf24; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--txt); font:17px/1.5 system-ui,sans-serif; }
+.barra { position:sticky; top:0; display:flex; align-items:center; gap:10px; padding:10px 18px; background:var(--card); border-bottom:1px solid var(--border); flex-wrap:wrap; }
+.barra .titulo { font-weight:700; margin-right:auto; color:var(--cyan); }
+.barra button, .barra a { font:inherit; font-size:14px; color:var(--txt); background:#1e293b; border:1px solid var(--border); border-radius:6px; padding:5px 11px; cursor:pointer; text-decoration:none; }
+main { max-width:1240px; margin:16px auto; padding:0 16px; }
+.slide { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:22px 26px; min-height:78vh; display:flex; flex-direction:column; gap:14px; }
+.slide[hidden] { display:none; }
+header { display:flex; justify-content:space-between; border-bottom:2px solid var(--cyan); padding-bottom:10px; }
+.num { margin:0; color:var(--amber); font-weight:700; font-size:14px; }
+h2 { margin:2px 0 0; font-size:26px; }
+.tempo { color:var(--amber); font-weight:700; }
+.duas { display:grid; grid-template-columns:1fr 1.15fr; gap:20px; align-items:center; }
+figure { margin:0; background:#0f172a; border:1px solid var(--border); border-radius:8px; padding:10px; }
+figure img { width:100%; border-radius:6px; display:block; }
+figcaption { font-size:13.5px; color:var(--muted); margin-top:6px; }
+code { background:#0f172a; padding:2px 5px; border-radius:4px; color:var(--amber); }
+a { color:var(--cyan); }
+</style>
+</head>
+<body>
+<nav class="barra">
+  <span class="titulo">FSC7116 — Parte 2: WRF Rio Bonito do Iguaçu – PR (07/11/2025)</span>
+  <button id="ant">◀ Anterior</button>
+  <span id="ind">1 / 10</span>
+  <button id="prox">Próximo ▶</button>
+  <a href="index_parte1.html">Parte 1 (Diagnóstico)</a>
+  <a href="apresentacao_parte1.html">Parte 1 (Slides)</a>
+  <a href="apresentacao/apresentacao_wrf_riobonito_07nov2025.pdf">Slides PDF</a>
+  <a href="index.html">Página Principal</a>
+</nav>
+<main>
+  <section class="slide" id="s1"><header><div><p class="num">Slide 1/10</p><h2>1/10 — O Caso Estudado: Rio Bonito do Iguaçu – PR (07/11/2025)</h2></div><p class="tempo">00 a 02 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>Observado (Defesa Civil / Simepar):</b> Tornado <b>F4</b> (~17:30–18:00 BRT / 20:30–21:00 UTC), ventos <code>333–418 km/h</code>, ~90% da área urbana atingida, 6 óbitos e &gt;800 atendimentos.</li><li><b>Janela WRF V4.6.0:</b> <code>07/11 06Z → 08/11 06Z</code> (<code>24 h</code>; saídas <code>d03</code> a cada <code>15 min</code>) em <code>16</code> núcleos MPI.</li><li><b>Pico (d03, 2 km):</b> <code>08/11 00:00 UTC</code> com <b>88,73 dBZ</b> e <b>W = 41,61 m/s</b>.</li></ul></div><figure><img src="figuras/dominios.png" alt="O Caso Estudado: Rio Bonito do Iguaçu – PR (07/11/2025)"><figcaption>Domínios aninhados 18 / 6 / 2 km centrados na cidade.</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s2"><header><div><p class="num">Slide 2/10</p><h2>2/10 — Conexão Direta com a Parte 1 (SBFI 83827 vs. WRF)</h2></div><p class="tempo">02 a 04 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>Perfil térmico/úmido (Parte 1):</b> <code>05/11 00Z</code>: <code>T/Td = 26,6/22,9 °C</code>, <code>MUCAPE = 3299,2 J/kg</code>; <code>07/11 12Z</code>: <code>PW = 46,5 mm</code>, JBN <code>41,0 kt</code>, shear 0–6 km <code>30,8 m/s</code> e <b>SRH 0–3 km LM = -574,8 m²/s²</b>.</li><li><b>Isoterma 0 °C (Obs vs. WRF):</b> Sondagem SBFI em <code>4,68 km</code> (07/11 12Z) e <code>4,78 km</code> (05/11 00Z) vs. WRF em <code>5,10 km</code> (cidade) e <code>5,39 km</code> (núcleo W máx).</li><li><b>Emanuel (1994) Reversível:</b> queda de <b>38,0%</b> no CAPE por <i>water loading</i> conectada a <code>QRAIN</code>/<code>QGRAUP</code>/<code>QHAIL</code>/<code>SLW</code> no WRF.</li></ul></div><figure><img src="figuras/dominios.png" alt="Conexão Direta com a Parte 1 (SBFI 83827 vs. WRF)"><figcaption>Altimetria e posicionamento das grades aninhadas.</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s3"><header><div><p class="num">Slide 3/10</p><h2>3/10 — Grade e Domínios Aninhados (WPS)</h2></div><p class="tempo">04 a 06 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>d01 (18 km, 58×58):</b> escala sinótica, contorno ERA5 3-horário.</li><li><b>d02 (6 km, 79×79):</b> oeste/centro-sul do PR e oeste de SC.</li><li><b>d03 (2 km, 97×97):</b> convecção explícita, <code>45</code> níveis η até <code>50 hPa</code>, saídas de <code>15 min</code> (97 instantes).</li></ul></div><figure><img src="figuras/dominios.png" alt="Grade e Domínios Aninhados (WPS)"><figcaption>Aninhamento Lambert 1:3 (~96 km de folga no d03).</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s4"><header><div><p class="num">Slide 4/10</p><h2>4/10 — Física Escolhida (namelist.input)</h2></div><p class="tempo">06 a 08 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>Microfísica (mp_physics = 9):</b> Milbrandt-Yau 2 momentos separando <code>QGRAUP</code> e <code>QHAIL</code>.</li><li><b>Cumulus (cu_physics = 3, 0, 0):</b> Grell-Freitas só no d01.</li><li><b>CLP / Radiação / Diagnósticos:</b> YSU, MM5, Noah, RRTMG, <code>do_radar_ref = 1</code>, <code>hailcast_opt = 0,0,1</code>, passo adaptativo.</li></ul></div><figure><img src="figuras/serie_temporal.png" alt="Física Escolhida (namelist.input)"><figcaption>Evolução de REFL_10CM, W, QGRAUP e QHAIL no d03.</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s5"><header><div><p class="num">Slide 5/10</p><h2>5/10 — Hidrometeoros 3D (z = (PH + PHB)/9,81)</h2></div><p class="tempo">08 a 11 min</p></header><div class="corpo"><div class="duas"><div><ul><li>Isosuperfícies 3D às <code>00:00 UTC</code> de 08/11 (exagero vertical 3×), com camadas externas (<code>QICE</code>, <code>QCLOUD</code>, <code>QSNOW</code>, <code>QRAIN</code>) translúcidas.</li><li>Núcleos internos destacados: <code>SLW</code> (6,34 g/kg), <code>QHAIL</code> (8,07 g/kg) e <code>QGRAUP</code> (9,11 g/kg); cenas interativas em <code>3d/*.html</code>.</li></ul></div><figure><img src="figuras/3d_todos.png" alt="Hidrometeoros 3D (z = (PH + PHB)/9,81)"><figcaption>Todos os hidrometeoros + SLW com núcleos internos visíveis.</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s6"><header><div><p class="num">Slide 6/10</p><h2>6/10 — Corte Vertical e Máximos (00:00Z)</h2></div><p class="tempo">11 a 13 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>QGRAUP máx:</b> <code>9,105 g/kg</code> a <code>10,38 km</code> (<code>-31,3 °C</code>).</li><li><b>SLW máx:</b> <code>6,338 g/kg</code> a <code>5,48 km</code> (<code>-1,2 °C</code>).</li><li><b>QHAIL máx:</b> <code>8,067 g/kg</code> a <code>5,53 km</code> (<code>-2,5 °C</code>); <b>QRAIN máx:</b> <code>6,651 g/kg</code>.</li></ul></div><figure><img src="figuras/corte_vertical.png" alt="Corte Vertical e Máximos (00:00Z)"><figcaption>Corte no núcleo de W máx com isotermas de 0, −20 e −40 °C.</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s7"><header><div><p class="num">Slide 7/10</p><h2>7/10 — Observado (GOES-19 IR + GLM) vs. WRF (d03)</h2></div><p class="tempo">13 a 15 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>Observação real (20:30 UTC):</b> GOES-19 Band 13 com topo a <b>−79,2 °C</b> (~23 km da cidade) e <b>1.849 raios GLM</b> no d03; <i>hook echo</i> no radar do Simepar e tornado F4 na cidade.</li><li><b>WRF Alvo (20:30Z) vs. Pico (00:00Z):</b> <code>48,1 dBZ</code> às 20:30Z (115,4 km SW); pico de <b>88,73 dBZ</b> atrasado ~3,5 h e deslocado 58,9–66,6 km N/NNO.</li></ul></div><figure><img src="figuras/refletividade.png" alt="Observado (GOES-19 IR + GLM) vs. WRF (d03)"><figcaption>Painel lado a lado: GOES-19 IR + GLM (20:30Z) vs. WRF Alvo vs. WRF Pico.</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s8"><header><div><p class="num">Slide 8/10</p><h2>8/10 — Precipitação Acumulada e HAILCAST</h2></div><p class="tempo">15 a 17 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>Chuva (24 h):</b> máx <b>89,21 mm</b> no d03; <b>49,21 mm</b> na cidade.</li><li><b>HAILCAST_DIAM_MAX:</b> até <b>23,52 mm</b> no norte do d03 (<code>0,00 mm</code> na cidade).</li></ul></div><figure><img src="figuras/chuva_granizo_d03.png" alt="Precipitação Acumulada e HAILCAST"><figcaption>Acumulado de chuva e diâmetro máximo de granizo no solo.</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s9"><header><div><p class="num">Slide 9/10</p><h2>9/10 — Análise Física, Water Loading e Limitações</h2></div><p class="tempo">17 a 19 min</p></header><div class="corpo"><div class="duas"><div><ul><li><b>Posição/fase vs. GOES-19:</b> atraso de ~3,5 h e deslocamento ~59–67 km N/NNO associados às condições de contorno ERA5 3-h.</li><li><b>Isoterma 0 °C e fusão:</b> WRF (<code>5,10–5,39 km</code>) acima da sondagem SBFI (<code>4,68 km</code>); camada quente espessa funde o granizo.</li><li><b>Emanuel (1994) Reversível &amp; 2 momentos:</b> queda de 38,0% no CAPE na Parte 1 corresponde ao freio hidrostático de <code>QRAIN+QGRAUP+QHAIL+SLW</code> no WRF; <code>D⁶</code> amplifica a refletividade.</li></ul></div><figure><img src="figuras/3d_SLW.png" alt="Análise Física, Water Loading e Limitações"><figcaption>Água super-resfriada 3D (SLW ≥ 0,20 g/kg).</figcaption></figure></div></div></section>
+  <section class="slide" hidden id="s10"><header><div><p class="num">Slide 10/10</p><h2>10/10 — Conclusões e Reprodutibilidade</h2></div><p class="tempo">19 a 20 min</p></header><div class="corpo"><div class="duas"><div><ul><li>Configuração 18/6/2 km documentada em <a href="wps/namelist.wps"><code>namelist.wps</code></a>, <a href="rodadas/r1_riobonito_07nov2025/namelist.input"><code>namelist.input</code></a> e <a href="RELATORIO_RODADA.md"><code>RELATORIO_RODADA.md</code></a>.</li><li>Página em <a href="index.html">index.html</a>, Parte 1 em <a href="index_parte1.html">index_parte1.html</a>, slides em <a href="apresentacao/apresentacao_wrf_riobonito_07nov2025.pdf">PDF</a> e cenas 3D em <code>3d/*.html</code>.</li></ul></div><figure><img src="figuras/3d_QHAIL.png" alt="Conclusões e Reprodutibilidade"><figcaption>Núcleo 3D de granizo (QHAIL ≥ 0,10 g/kg) às 00:00 UTC.</figcaption></figure></div></div></section>
+</main>
+<script>
+const slides = [...document.querySelectorAll('.slide')];
+let i = 0;
+function go(n) {
+  slides[i].hidden = true;
+  i = (n + slides.length) % slides.length;
+  slides[i].hidden = false;
+  document.getElementById('ind').textContent = (i + 1) + ' / ' + slides.length;
+}
+document.getElementById('ant').onclick = () => go(i - 1);
+document.getElementById('prox').onclick = () => go(i + 1);
+document.addEventListener('keydown', e => {
+  if (e.key === 'ArrowRight') go(i + 1);
+  if (e.key === 'ArrowLeft') go(i - 1);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WRF-ARW 07/11/2025 — Rio Bonito do Iguaçu – PR (FSC7116)</title>
+<style>
+:root { --bg:#0b132b; --card:#131e3a; --border:#2e4066; --txt:#f8fafc; --muted:#94a3b8; --cyan:#38bdf8; --amber:#fbbf24; --rose:#f87171; --emerald:#34d399; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--txt); font:16px/1.6 system-ui,sans-serif; }
+main { max-width:1240px; margin:0 auto; padding:24px 18px 60px; }
+.hero { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:26px 28px; }
+.badge { color:var(--cyan); font-weight:700; font-size:13px; letter-spacing:.04em; }
+h1 { margin:6px 0 10px; font-size:30px; }
+h2 { color:var(--cyan); border-bottom:2px solid var(--border); padding-bottom:6px; }
+h3 { color:var(--amber); }
+section { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:20px 26px; margin-top:22px; }
+.kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin:16px 0; }
+.kpi { background:#0f172a; border:1px solid var(--border); border-radius:10px; padding:12px; display:flex; flex-direction:column; }
+.kpi span { color:var(--muted); font-size:13px; } .kpi b { font-size:22px; color:var(--amber); } .kpi small { color:var(--txt); }
+.links { display:flex; flex-wrap:wrap; gap:8px; }
+.links a { background:#1e293b; border:1px solid var(--border); border-radius:8px; padding:6px 12px; color:var(--txt); text-decoration:none; font-size:14px; }
+.links a.destaque { border-color:var(--amber); color:var(--amber); }
+.grid2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+.grid4 { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; }
+figure { margin:0; background:#0f172a; border:1px solid var(--border); border-radius:10px; padding:8px; }
+figure img { width:100%; border-radius:6px; display:block; }
+figcaption { margin-top:6px; font-size:13px; color:var(--muted); }
+code { background:#0f172a; color:var(--amber); padding:1px 5px; border-radius:4px; }
+table { width:100%; border-collapse:collapse; font-size:14px; margin-top:10px; }
+th, td { border:1px solid var(--border); padding:6px 8px; text-align:left; vertical-align:top; }
+th { background:#1e293b; color:var(--cyan); }
+.destaque-box { background:#0f172a; border-left:4px solid var(--amber); padding:12px 16px; border-radius:6px; margin-bottom:12px; }
+.abas { display:flex; flex-wrap:wrap; gap:6px; margin:8px 0; }
+.btn3d { background:#1e293b; color:var(--txt); border:1px solid var(--border); border-radius:6px; padding:5px 10px; cursor:pointer; }
+.btn3d.ativo { border-color:var(--amber); color:var(--amber); }
+iframe { width:100%; height:640px; border:1px solid var(--border); border-radius:10px; background:#fff; }
+a { color:var(--cyan); }
+li { margin-bottom:6px; }
+@media (max-width:900px) { .kpis, .grid2, .grid4 { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <span class="badge">UFSC • FSC7116 Meteorologia de Mesoescala • Seminário Final (Parte 1: Sondagens + Parte 2: WRF-ARW 3D)</span>
+    <h1>Simulação WRF-ARW — Rio Bonito do Iguaçu – PR (07/11/2025)</h1>
+    <p><b>Observação oficial (Defesa Civil / Simepar):</b> Tornado <b>F4</b> (~17:30–18:00 BRT / 20:30–21:00 UTC), ventos estimados entre <code>333 e 418 km/h</code>, ~90% da área urbana atingida, 6 óbitos e &gt;800 atendimentos. Simulação explícita (<code>18 / 6 / 2 km</code>) com <b>Milbrandt-Yau 2 momentos</b> (<code>mp_physics = 9</code>) e ERA5 (<code>3 h</code>).</p>
+    <div class="kpis">
+      <div class="kpi"><span>Pico REFL_10CM (00:00Z 08/11)</span><b>88,7 dBZ</b><small>Alvo (20:30Z): 48,1 dBZ (115,4 km)</small></div>
+      <div class="kpi"><span>Ascendente Máxima (W)</span><b>41,6 m/s</b><small>centro de massa: 41,51 m/s (66,6 km)</small></div>
+      <div class="kpi"><span>QGRAUP / QHAIL / SLW</span><b>9,11 / 8,07 / 6,34</b><small>máximos em g/kg no d03 (2 km)</small></div>
+      <div class="kpi"><span>Chuva / HAILCAST Solo</span><b>89,2 / 23,5 mm</b><small>na cidade: 49,2 / 0,0 mm</small></div>
+    </div>
+    <div class="links">
+      <a class="destaque" href="index_parte1.html">Parte 1: Diagnóstico Completo (Web)</a>
+      <a href="apresentacao_parte1.html">Parte 1: Slides Web Interativos</a>
+      <a href="apresentacao/apresentacao_meso_riobonito_07nov2025.pdf">Parte 1: Defesa Oral (PDF)</a>
+      <a href="apresentacao/apresentacao_parte1_lab_riobonito_07nov2025.pdf">Parte 1: Laboratório &amp; QC (PDF)</a>
+      <a class="destaque" href="apresentacao/apresentacao_wrf_riobonito_07nov2025.pdf">Parte 2: Slides WRF (PDF)</a>
+      <a href="apresentacao/apresentacao_wrf_riobonito_07nov2025.pptx">Parte 2: Slides WRF (.pptx)</a>
+      <a href="apresentacao_parte2.html">Parte 2: Slides Web Interativos</a>
+      <a href="Seminario_plot_sounding_riobonito_07nov2025.ipynb">Notebook Parte 1 (.ipynb)</a>
+      <a href="RELATORIO_RODADA.md">RELATORIO_RODADA.md</a>
+      <a href="wps/namelist.wps">namelist.wps</a>
+      <a href="rodadas/r1_riobonito_07nov2025/namelist.input">namelist.input</a>
+    </div>
+  </div>
+
+  <section>
+    <h2>0. Conexão Direta com a Parte 1: Sondagens SBFI (83827) &amp; Emanuel (1994)</h2>
+    <p>O diagnóstico observacional dos três regimes em <b>Foz do Iguaçu — Cataratas (SBFI 83827)</b> (<code>-25,51°, -54,58°</code>, <code>180 m</code>) está detalhado em <a href="index_parte1.html">index_parte1.html</a> e <a href="apresentacao_parte1.html">apresentacao_parte1.html</a>:</p>
+    <ul>
+      <li><b>Regimes Termodinâmicos (Parte 1):</b> <b>Estável</b> (<code>06/11 12Z</code>: <code>MUCAPE = 0,0 J/kg</code>, <code>PW = 18,3 mm</code>), <b>Neutro — dia do evento</b> (<code>07/11 12Z</code>: <code>T/Td = 24,6/18,6 °C</code>, <code>PW = 46,5 mm</code>, JBN em 925 hPa de <code>41,0 kt</code>, shear 0–6 km = <code>30,8 m/s</code>, <b>SRH 0–3 km LM = -574,8 m²/s²</b>) e <b>Instável</b> (<code>05/11 00Z</code>: <code>T/Td = 26,6/22,9 °C</code>, <code>MUCAPE = 3299,2 J/kg</code>, vento 925 hPa fraco de <code>7,0 kt</code> e <code>SRH 0–3 km LM = -65,8 m²/s²</code>).</li>
+      <li><b>Isoterma de 0 °C (Sondagem Observada vs. WRF):</b> na sondagem observada em SBFI, a isoterma de 0 °C situava-se em <code>4,68 km</code> (<code>576,8 hPa</code> em 07/11 12Z) e <code>4,78 km</code> (<code>573,4 hPa</code> em 05/11 00Z); no WRF (<code>00:00 UTC</code>), elevou-se para <code>5,10 km</code> sobre Rio Bonito do Iguaçu e <code>5,39 km</code> no núcleo convectivo (+0,4 a +0,7 km pela advecção quente e liberação de calor latente).</li>
+      <li><b>Emanuel (1994) Reversível ↔ Water Loading no WRF:</b> no modo reversível (<code>Tρ ≈ Tv(1−rl)</code>) da Parte 1 (<code>05/11 00Z</code>), a retenção de condensado reduziu o CAPE em <b>38,0%</b> (<code>3048,3 → 1889,4 J/kg</code>). Na nuvem WRF, a carga combinada de <code>QRAIN</code> (<code>6,651 g/kg</code>), <code>QGRAUP</code> (<code>9,105 g/kg</code>), <code>QHAIL</code> (<code>8,067 g/kg</code>) e <code>SLW</code> (<code>6,338 g/kg</code>) impõe exatamente esse freio hidrostático sobre a flutuabilidade.</li>
+    </ul>
+    <div class="grid2" style="margin-top:12px;">
+      <figure><img src="metpack/fig_3_soundings_complete_analysis.png" alt="Skew-T SBFI 83827"><figcaption>Comparação Skew-T dos três regimes em Foz do Iguaçu (SBFI 83827).</figcaption></figure>
+      <figure><img src="metpack/fig_3_soundings_emanuel_matrices.png" alt="Matrizes de Emanuel SBFI 83827"><figcaption>Matrizes 2D de Kerry Emanuel (1994): Reversível vs Pseudoadiabático.</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>1. Domínios Aninhados (WPS) e Evolução Temporal (d03, 2 km)</h2>
+    <div class="grid2">
+      <figure><img src="figuras/dominios.png" alt="Domínios WRF 18/6/2 km"><figcaption>Aninhamento triplo Lambert (<code>18 / 6 / 2 km</code>; <code>58×58</code>, <code>79×79</code> e <code>97×97</code> pontos) centrado em Rio Bonito do Iguaçu (<code>-25,491°, -52,526°</code>).</figcaption></figure>
+      <figure><img src="figuras/serie_temporal.png" alt="Série temporal d03"><figcaption>Evolução no <code>d03</code> entre <code>07/11 06Z</code> e <code>08/11 06Z</code> (<code>97</code> saídas a cada <code>15 min</code>): pico às <code>00:00 UTC</code> de 08/11.</figcaption></figure>
+    </div>
+    <h3>Configuração e Justificativas (<code>r1_riobonito_07nov2025</code>)</h3>
+    <table>
+      <thead><tr><th>Componente</th><th>Opção na <code>namelist</code></th><th>Justificativa Física e Numérica</th></tr></thead>
+      <tbody>
+        <tr><td><b>Modelo / Ambiente</b></td><td><code>WRF V4.6.0</code> • <code>16</code> núcleos MPI</td><td>Cluster VLab/UFSC; conclusão com <code>SUCCESS COMPLETE WRF</code>.</td></tr>
+        <tr><td><b>Entrada / Saídas d03</b></td><td><b>ERA5</b> 3-horário (<code>interval_seconds = 10800</code>)<br><code>history_interval = 60, 30, 15</code> (<code>97</code> saídas no <code>d03</code>)</td><td>NSF NCAR ERA5 Open Data (AWS S3) via era5_to_int (3 h); intervalo de <code>15 min</code> no domínio interno (<code>d03</code>) atendendo ao requisito temporal de alta frequência.</td></tr>
+        <tr><td><b>Domínios</b></td><td><code>max_dom = 3</code> (<code>18 / 6 / 2 km</code>) • <code>45</code> níveis até <code>50 hPa</code></td><td><code>d01</code> 58×58, <code>d02</code> 79×79, <code>d03</code> 97×97 (~192 km) resolvendo explicitamente a convecção profunda.</td></tr>
+        <tr><td><b>Microfísica</b></td><td><code>mp_physics = 9, 9, 9</code> (Milbrandt-Yau 2 momentos)</td><td>Separa explicitamente graupel (<code>QGRAUP</code>) e granizo (<code>QHAIL</code>) prevendo massa e concentração numérica.</td></tr>
+        <tr><td><b>Cumulus / CLP / Radiação</b></td><td><code>cu = 3, 0, 0</code> (GF) • YSU (1) • MM5 (1) • Noah (2) • RRTMG (4/4)</td><td>Cumulus apenas no <code>d01</code>; <code>do_radar_ref = 1</code>, <code>hailcast_opt = 0,0,1</code>, passo adaptativo (<code>target_cfl = 1.2</code>).</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>2. Visualização 3D por Hidrometeoro (<code>z = (PH + PHB)/9,81</code>)</h2>
+    <p>Figuras 3D no pico convectivo (<b>2025-11-08 00:00:00 UTC</b>), exagero vertical 3× e cálculo de <code>SLW = QCLOUD + QRAIN</code> para <code>T &lt; 0 °C</code>. Na cena combinada (<code>3d_todos.png</code> e <code>3d/todos.html</code>), opacidade e limiares das camadas externas (<code>QICE</code>, <code>QCLOUD</code>, <code>QSNOW</code>, <code>QRAIN</code>) foram ajustados para destacar claramente os núcleos internos de graupel, granizo e SLW.</p>
+    <div class="grid4">
+      <figure><img src="figuras/3d_QCLOUD.png" alt="3D QCLOUD"><figcaption>Nuvem (QCLOUD) ≥ 0,10 g/kg — máx 4,052 g/kg a 4,89 km</figcaption></figure>
+      <figure><img src="figuras/3d_QRAIN.png" alt="3D QRAIN"><figcaption>Chuva (QRAIN) ≥ 0,50 g/kg — máx 6,651 g/kg a 4,23 km</figcaption></figure>
+      <figure><img src="figuras/3d_QICE.png" alt="3D QICE"><figcaption>Gelo (QICE) ≥ 0,05 g/kg — máx 2,573 g/kg a 10,99 km</figcaption></figure>
+      <figure><img src="figuras/3d_QSNOW.png" alt="3D QSNOW"><figcaption>Neve (QSNOW) ≥ 0,10 g/kg — máx 2,719 g/kg a 13,22 km</figcaption></figure>
+      <figure><img src="figuras/3d_QGRAUP.png" alt="3D QGRAUP"><figcaption>Graupel (QGRAUP) ≥ 0,50 g/kg — máx 9,105 g/kg a 10,38 km</figcaption></figure>
+      <figure><img src="figuras/3d_QHAIL.png" alt="3D QHAIL"><figcaption>Granizo (QHAIL) ≥ 0,10 g/kg — máx 8,067 g/kg a 5,53 km</figcaption></figure>
+      <figure><img src="figuras/3d_SLW.png" alt="3D SLW"><figcaption>Água super-resfriada (SLW) ≥ 0,20 g/kg — máx 6,338 g/kg a 5,48 km</figcaption></figure>
+      <figure><img src="figuras/3d_todos.png" alt="3D Todos"><figcaption>Todos combinados + SLW (camadas externas translúcidas)</figcaption></figure>
+    </div>
+    <h3>Explorador 3D Interativo (Plotly Isosurface)</h3>
+    <div class="abas">
+      <button type="button" onclick="troca3d('todos', this)" class="btn3d ativo">Todos + SLW (Núcleos Destacados)</button>
+      <button type="button" onclick="troca3d('QCLOUD', this)" class="btn3d">QCLOUD</button>
+      <button type="button" onclick="troca3d('QRAIN', this)" class="btn3d">QRAIN</button>
+      <button type="button" onclick="troca3d('QICE', this)" class="btn3d">QICE</button>
+      <button type="button" onclick="troca3d('QSNOW', this)" class="btn3d">QSNOW</button>
+      <button type="button" onclick="troca3d('QGRAUP', this)" class="btn3d">QGRAUP</button>
+      <button type="button" onclick="troca3d('QHAIL', this)" class="btn3d">QHAIL</button>
+      <button type="button" onclick="troca3d('SLW', this)" class="btn3d">SLW</button>
+    </div>
+    <iframe id="frame3d" src="3d/todos.html" title="Hidrometeoros 3D Interativos"></iframe>
+  </section>
+
+  <section>
+    <h2>3. Corte Vertical e Tabela Auditada dos Hidrometeoros (00:00 UTC)</h2>
+    <div class="grid2">
+      <figure><img src="figuras/corte_vertical.png" alt="Corte vertical"><figcaption>Corte O–L no núcleo de <code>W</code> máx (<b>41,51 m/s</b> no centro de massa) com isotermas de <b>0 °C</b> (<code>5,39 km</code>), <b>−20 °C</b> (<code>8,62 km</code>) e <b>−40 °C</b> (<code>11,48 km</code>).</figcaption></figure>
+      <div><table>
+          <thead><tr><th>Hidrometeoro</th><th style="text-align:right">Máx (g/kg)</th><th style="text-align:right">z (km)</th><th style="text-align:right">T (°C)</th><th style="text-align:right">P (hPa)</th><th style="text-align:right">Limiar 3D</th></tr></thead>
+          <tbody>
+            <tr><td><code>QCLOUD</code> — Nuvem</td><td style="text-align:right"><b>4,052</b></td><td style="text-align:right">4,89</td><td style="text-align:right">2,2</td><td style="text-align:right">559,5</td><td style="text-align:right">0,10</td></tr>
+            <tr><td><code>QRAIN</code> — Chuva</td><td style="text-align:right"><b>6,651</b></td><td style="text-align:right">4,23</td><td style="text-align:right">6,4</td><td style="text-align:right">608,4</td><td style="text-align:right">0,50</td></tr>
+            <tr><td><code>QICE</code> — Gelo</td><td style="text-align:right"><b>2,573</b></td><td style="text-align:right">10,99</td><td style="text-align:right">-34,4</td><td style="text-align:right">248,4</td><td style="text-align:right">0,05</td></tr>
+            <tr><td><code>QSNOW</code> — Neve</td><td style="text-align:right"><b>2,719</b></td><td style="text-align:right">13,22</td><td style="text-align:right">-58,9</td><td style="text-align:right">174,9</td><td style="text-align:right">0,10</td></tr>
+            <tr><td><code>QGRAUP</code> — Graupel</td><td style="text-align:right"><b>9,105</b></td><td style="text-align:right">10,38</td><td style="text-align:right">-31,3</td><td style="text-align:right">270,2</td><td style="text-align:right">0,50</td></tr>
+            <tr><td><code>QHAIL</code> — Granizo</td><td style="text-align:right"><b>8,067</b></td><td style="text-align:right">5,53</td><td style="text-align:right">-2,5</td><td style="text-align:right">515,7</td><td style="text-align:right">0,10</td></tr>
+            <tr><td><code>SLW</code> — Água super-resfriada</td><td style="text-align:right"><b>6,338</b></td><td style="text-align:right">5,48</td><td style="text-align:right">-1,2</td><td style="text-align:right">520,4</td><td style="text-align:right">0,20</td></tr>
+          </tbody>
+      </table></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>4. Comparação com Observação Real (GOES-19 IR + GLM), Chuva e HAILCAST</h2>
+    <div class="destaque-box"><b>O que foi observado em 07/11/2025 (~20:30 UTC / 17:30 BRT):</b> A Defesa Civil do PR e o Simepar confirmaram um tornado <b>F4</b> em Rio Bonito do Iguaçu (ventos estimados de <b>333–418 km/h</b>, ~90% da área urbana destruída, 6 óbitos e &gt;800 atendimentos), com assinatura de <i>hook echo</i> no radar do Simepar e surto tornádico regional no centro-sul/sudoeste do PR. No mesmo instante (<code>20:30 UTC</code>), o satélite <b>GOES-19 (Canal 13, 10,3 µm)</b> registrou topos convectivos de até <b>−79,2 °C</b> sobre o <code>d03</code> (a ~23 km da cidade; <code>−87,0 °C</code> regional) acompanhados por <b>1.849 raios GLM</b> dentro do <code>d03</code> (<code>20:25–20:35 UTC</code>).</div>
+    <figure style="margin-bottom:14px;">
+      <img src="figuras/refletividade.png" alt="GOES-19 IR + GLM vs WRF REFL_10CM">
+      <figcaption><b>Painel lado a lado:</b> Observação real <b>GOES-19 IR (10,3 µm) + Raios GLM (20:30 UTC)</b> vs. <b>WRF Alvo (20:30 UTC: 48,1 dBZ)</b> vs. <b>WRF Pico (00:00 UTC: 88,7 dBZ)</b>.</figcaption>
+    </figure>
+    <div class="grid2">
+      <figure><img src="figuras/goes19_ir_glm_2030Z.png" alt="GOES-19 IR + GLM Regional e d03"><figcaption>Observação real GOES-19 Band 13 + GLM (20:30 UTC): visão regional (<code>7.294</code> raios) e zoom no domínio <code>d03</code> (<code>1.849</code> raios).</figcaption></figure>
+      <figure><img src="figuras/chuva_granizo_d03.png" alt="Chuva e HAILCAST"><figcaption>Chuva acumulada em 24 h (máx <b>89,21 mm</b>; cidade <b>49,21 mm</b>) e <code>HAILCAST_DIAM_MAX</code> (máx <b>23,52 mm</b>; cidade <b>0,00 mm</b>).</figcaption></figure>
+    </div>
+    <ul>
+      <li><b>Erro espaço-temporal do modelo:</b> enquanto GOES-19 + GLM e o radar do Simepar já indicavam convecção severa madura exatamente sobre Rio Bonito do Iguaçu às <code>20:30 UTC</code>, o WRF iniciou a célula principal com atraso de <code>~3,5 h</code> (pico às <code>00:00 UTC</code> de 08/11) e deslocamento de <code>58,9–66,6 km</code> ao N/NNO — refletindo sensibilidade do disparo convectivo às condições de contorno ERA5 de 3 h.</li>
+      <li><b>Fusão e dependência D⁶:</b> com isoterma de 0 °C em <code>5,10–5,39 km</code> (mais alta que os <code>4,68 km</code> observados em SBFI), a espessa camada quente funde parte do granizo na descida; o esquema de 2 momentos amplifica a refletividade (<code>88,7 dBZ</code>) pela dependência em <code>D⁶</code>.</li>
+    </ul>
+  </section>
+</main>
+<script>
+function troca3d(nome, btn) {
+  document.getElementById('frame3d').src = '3d/' + nome + '.html';
+  document.querySelectorAll('.btn3d').forEach(b => b.classList.remove('ativo'));
+  btn.classList.add('ativo');
+}
+</script>
+</body>
+</html>
